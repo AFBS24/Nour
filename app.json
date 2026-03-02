@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "NOUR",
+    "slug": "nour-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "nour",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAFAF6"
+    },
+    "ios": {
+      "bundleIdentifier": "com.nour.app",
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FAFAF6"
+      },
+      "package": "com.nour.app"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c2dc9085-003f-4bf5-8ab0-ec387e1014f0"
+      }
+    },
+    "owner": "anta15"
+  }
+}
